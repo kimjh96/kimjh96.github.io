@@ -59,6 +59,14 @@ export const experiences: ExperienceItem[] = [
     period: '2025.12 ~ 2026.08',
     location: '서울',
     summary: '동물 행동 분석 소프트웨어 ‘액트버스’의 프론트엔드를 담당했습니다.',
+    impacts: [
+      { text: '액트버스 제품군의 개발 컨벤션을 정립하고 웹·어드민을 재구축' },
+      { text: '팀 전체가 AI 에이전트와 함께 개발할 수 있도록 규칙·검증·지식 관리 체계 구축' }
+    ],
+    bullets: [
+      '데이터 라벨링·검수·정산을 위한 액트버스 엔진 어드민 개발',
+      '제품군 공통 디자인 시스템과 UI 컴포넌트 라이브러리 구축·운영'
+    ],
     stack: ['React', 'Next.js', 'Vite', 'TypeScript', 'Tailwind CSS']
   },
   {
@@ -119,7 +127,7 @@ export const projects: ProjectItem[] = [
     description:
       '국회의원과 지방 선출직이 어떤 활동을 했는지, 법안이 무슨 일을 하는지 쉽게 풀어서 보여주는 서비스입니다.',
     links: [{ label: 'Web', href: 'https://plen.kr/' }],
-    stack: ['React', 'React Native', 'Hono', 'Supabase', 'flemo', 'TypeScript'],
+    stack: ['React', 'React Native', 'Hono', 'Supabase', 'Flemo', 'TypeScript'],
     logo: '/logos/plen.svg'
   },
   {
@@ -131,7 +139,7 @@ export const projects: ProjectItem[] = [
       { label: 'App Store', href: 'https://apps.apple.com/kr/app/시플로/id6757798018' },
       { label: 'Google Play', href: 'https://play.google.com/store/apps/details?id=com.shiflo' }
     ],
-    stack: ['React', 'React Native', 'Supabase', 'flemo', 'Emotion'],
+    stack: ['React', 'React Native', 'Hono', 'Supabase', 'Flemo', 'Emotion'],
     logo: '/logos/shiflo.svg',
     logoDark: '/logos/shiflo-dark.svg',
     logoInset: true
