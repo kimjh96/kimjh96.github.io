@@ -58,7 +58,7 @@ export const experiences: ExperienceItem[] = [
     role: 'Frontend Developer',
     period: '2025.12 ~ 2026.08',
     location: '서울',
-    summary: '동물 행동 분석 소프트웨어 ‘액트버스’의 프론트엔드를 담당했습니다.',
+    summary: '동물 행동 분석 소프트웨어 ‘액트버스’ 제품군의 웹과 운영 도구를 개발했습니다.',
     impacts: [
       { text: '액트버스 제품군의 개발 컨벤션을 정립하고 웹·어드민을 재구축' },
       { text: '팀 전체가 AI 에이전트와 함께 개발할 수 있도록 규칙·검증·지식 관리 체계 구축' }
