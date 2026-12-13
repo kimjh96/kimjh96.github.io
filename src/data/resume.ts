@@ -127,7 +127,7 @@ export const projects: ProjectItem[] = [
     description:
       '국회의원과 지방 선출직이 어떤 활동을 했는지, 법안이 무슨 일을 하는지 쉽게 풀어서 보여주는 서비스입니다.',
     links: [{ label: 'Web', href: 'https://plen.kr/' }],
-    stack: ['React', 'React Native', 'Hono', 'Supabase', 'Flemo', 'TypeScript'],
+    stack: ['React', 'React Native', 'Hono', 'Supabase', 'Flemo', 'TypeScript', 'Tailwind CSS'],
     logo: '/logos/plen.svg'
   },
   {
@@ -139,7 +139,7 @@ export const projects: ProjectItem[] = [
       { label: 'App Store', href: 'https://apps.apple.com/kr/app/시플로/id6757798018' },
       { label: 'Google Play', href: 'https://play.google.com/store/apps/details?id=com.shiflo' }
     ],
-    stack: ['React', 'React Native', 'Hono', 'Supabase', 'Flemo', 'Emotion'],
+    stack: ['React', 'React Native', 'Hono', 'Supabase', 'Flemo', 'TypeScript', 'Tailwind CSS'],
     logo: '/logos/shiflo.svg',
     logoDark: '/logos/shiflo-dark.svg',
     logoInset: true
