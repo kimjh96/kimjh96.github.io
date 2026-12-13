@@ -136,6 +136,7 @@ export const projects: ProjectItem[] = [
     description:
       '교대근무자의 근무와 개인 일정을 한눈에 보고, 동료와 근무를 공유하거나 교환을 요청할 수 있는 일정 관리 앱입니다.',
     links: [
+      { label: 'Web', href: 'https://shiflo.team/' },
       { label: 'App Store', href: 'https://apps.apple.com/kr/app/시플로/id6757798018' },
       { label: 'Google Play', href: 'https://play.google.com/store/apps/details?id=com.shiflo' }
     ],
