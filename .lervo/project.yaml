@@ -1,0 +1,12 @@
+schemaVersion: 1
+projectId: prj_b91288474ba14c85
+name: kimjh96-github-io
+root: .
+createdAt: 2026-12-13T13:10:45.745Z
+dataPolicy:
+  eventMetadataRetentionDays: 90
+  artifactRetentionDays: 30
+  persistRawPrompts: false
+  persistDocumentBodiesInEvents: false
+  hubSyncEnabled: false
+  eventPayloadMode: allowlist

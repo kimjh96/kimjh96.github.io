@@ -1,0 +1,69 @@
+schemaVersion: 2
+taxonomyId: decisions.default
+decisionRoot: docs/decisions
+legacyRoots:
+  - docs/adr
+maxLeafDocuments: 24
+documentPolicy:
+  capacity:
+    maxDirectDocuments: 32
+    maxDocumentBearingChildDirectories: 32
+    maxRepositoryDocuments: 4096
+    maxNormalizedFamilyOutputs: 12
+    overrides: []
+  roles:
+    - roleId: public_overview
+      scopePath: .
+      path: README.md
+      cardinality: one
+      lifecycleOwner: user
+      relocation: preserve
+      rewritePolicy: repository_tool
+      required: false
+    - roleId: continuation_source
+      scopePath: .
+      path: .lervo/state/workstreams/current.json
+      cardinality: one
+      lifecycleOwner: lervo
+      relocation: exact_legacy_alias
+      rewritePolicy: lervo_exact
+      required: false
+      legacyAliases:
+        - HANDOFF.md
+  rewrite:
+    maxRewriters: 16
+    maxManagedRulesPerRewriter: 256
+    maxManagedRuleBytes: 16384
+routes:
+  - id: security
+    path: security
+    priority: 100
+    description: "Security posture: authentication, authorization, credential handling, privacy, and encryption."
+  - id: data
+    path: data
+    priority: 90
+    description: Data models, schemas, storage, persistence, and data migration.
+  - id: architecture
+    path: architecture
+    priority: 80
+    description: "System structure: component boundaries, integrations, protocols, and programming interfaces."
+  - id: product
+    path: product
+    priority: 70
+    description: Product scope, user experience, requirements, workflows, and features.
+  - id: delivery
+    path: delivery
+    priority: 60
+    description: Build, packaging, release, distribution, deployment, and continuous integration.
+  - id: operations
+    path: operations
+    priority: 50
+    description: "Runtime operation: observability, monitoring, diagnostics, incident handling, and recovery."
+  - id: quality
+    path: quality
+    priority: 40
+    description: Testing, verification, reliability, performance, and accessibility.
+  - id: development
+    path: development
+    priority: 30
+    description: Developer tooling, dependencies, code style, and repository conventions.
